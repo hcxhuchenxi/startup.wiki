@@ -1,5 +1,7 @@
 Welcome to the startup wiki!
 
+apt update
+apt install software-properties-common
 add-apt-repository ppa:deadsnakes/ppa
 apt update
 apt install python3.7
